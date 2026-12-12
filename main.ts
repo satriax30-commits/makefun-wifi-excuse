@@ -1,7 +1,7 @@
 // The Funniest One-Line Excuse Your Wi-Fi Gave for Dropping
 //
 // Joke design, in my own words:
-// - Voice: the router itself is apologising, first person, like a tired
+// - Voice: the router itself is apologizing, first person, like a tired
 //   flatmate rather than a status code. "Sorry, I dropped you:" puts the
 //   confession up front so the rest can be pure excuse.
 // - Concrete detail: a specific number (43 devices) beats "too many
